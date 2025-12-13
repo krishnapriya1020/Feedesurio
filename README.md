@@ -1,3 +1,15 @@
-# feedesurio
+# Feedesurio – Food Recovery & Redistribution Platform
 
-Feedesurio: A web-based food donation and distribution platform connecting donors, recipients, and volunteers. Built using HTML, CSS, and JavaScript, this front-end application facilitates food recovery and distribution, bridging the gap between food surplus and scarcity
+## 🌐 Live Website
+🔗 https://krishnapriya1020.github.io/Feedesurio/
+
+## 📌 Project Overview
+Feedesurio is a web-based platform designed to support food recovery and food redistribution.
+It connects food donors and receivers through a simple and responsive user interface.
+
+## 🛠️ Technologies Used
+- HTML
+- CSS
+
+## 🚀 Deployment
+- Deployed using GitHub Pages
